@@ -26,6 +26,7 @@ The workflow consists of five primary components:
 
 The general execution process follows these steps:
 
+
 1. **User Request:** A user submits a request to investigate a security alert.
 2. **Orchestration:** The orchestrator interprets the request and determines which specialized agents are needed.
 3. **Task Delegation:** The orchestrator delegates individual responsibilities to the appropriate sub-agents.
@@ -58,6 +59,8 @@ The general execution process follows these steps:
 ├── reports/
 │   ├── README.md
 │   └── sample-report.md
+
+```
 
 ## Disclaimer
 
